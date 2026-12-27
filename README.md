@@ -21,18 +21,18 @@ Gründer von [Venox](https://venox.ai) — individuelle Software, Apps, Schnitts
 
 ## Open-Source KI-Skills
 
-- **[Lern mich kennen](https://github.com/dominicvenox/lern-mich-kennen)** — Hilft deiner KI, dich und deine Arbeitsweise kennenzulernen
-- **[Venox Website](https://github.com/dominicvenox/venox-web)** — Websites gestalten, bauen und gezielt mit Bewegung verfeinern
-- **[Venox SEO/GEO](https://github.com/dominicvenox/venox-seogeo)** — Belegbare SEO- und GEO-Audits mit KI-Sichtbarkeits-Tracking
+- **[Lern mich kennen](https://github.com/dominicgerberde/lern-mich-kennen)** — Hilft deiner KI, dich und deine Arbeitsweise kennenzulernen
+- **[Venox Website](https://github.com/dominicgerberde/venox-web)** — Websites gestalten, bauen und gezielt mit Bewegung verfeinern
+- **[Venox SEO/GEO](https://github.com/dominicgerberde/venox-seogeo)** — Belegbare SEO- und GEO-Audits mit KI-Sichtbarkeits-Tracking
 
 ## Kontakt & Kanäle
 
 - [dominicgerber.de](https://dominicgerber.de/)
 - [venox.ai](https://venox.ai)
-- [LinkedIn (Dominic Gerber)](https://www.linkedin.com/in/dominic-gerber-venox/)
-- [LinkedIn (Venox)](https://www.linkedin.com/company/venox-ai/)
-- [YouTube](https://www.youtube.com/@dominicvenox)
-- [X (@dominicvenox)](https://x.com/dominicvenox)
-- [Instagram](https://www.instagram.com/dominicvenox/)
+- [LinkedIn (Dominic Gerber)](https://www.linkedin.com/in/dominicgerberde/)
+- [LinkedIn (Venox)](https://www.linkedin.com/company/venoxsoftware/)
+- [YouTube](https://www.youtube.com/@dominicgerberde)
+- [X (@dominicgerberde)](https://x.com/dominicgerberde)
+- [Instagram](https://www.instagram.com/dominicgerberde/)
 - [Facebook](https://www.facebook.com/dominicvenox)
 - [TikTok](https://www.tiktok.com/@dominicvenox)
