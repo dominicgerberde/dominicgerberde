@@ -1,32 +1,38 @@
 <p align="left">
-  <a href="https://dominicgerber.com/">
-    <img src="https://dominicgerber.com/dominic-gerber.jpg" alt="Dominic Gerber – Solo Founder & AI Entrepreneur" width="120" height="120" style="border-radius: 50%;" />
+  <a href="https://dominicgerber.de/">
+    <img src="https://dominicgerber.de/dominic-gerber.jpg" alt="Dominic Gerber – Gründer von Venox" width="120" height="120" style="border-radius: 50%;" />
   </a>
 </p>
 
 # Dominic Gerber
 
-Solo founder from Hohenlohe, Germany, shipping AI-run businesses in public. Through [Venox AI](https://venox.ai) and my own bootstrapped products, I build businesses where AI and automation handle the boring work — no investors, no office.
+Gründer von [Venox](https://venox.ai) — individuelle Software, Apps, Schnittstellen sowie Wartung & Betrieb für Unternehmen im DACH-Raum. Parallel baue ich eigene KI-Produkte, Apps und Spiele aus Hohenlohe.
 
-🌐 **Website:** [dominicgerber.com](https://dominicgerber.com/)
+**Website:** [dominicgerber.de](https://dominicgerber.de/)
 
-## Projects
+## Unternehmen & Projekte
 
-- **[Feeedback](https://feeedback.com)** — Personalized Google review cards with QR code
-- **[HeimatCheck](https://heimatcheck.app)** — Heimatkaufen gift card balances in Apple Wallet
-- **[Flappy RDSTR](https://flappy-roadster.com)** — Retro style flappy game about the new Roadster
+- **[Venox](https://venox.ai)** — Individuelle Software, Apps, Schnittstellen sowie Wartung & Betrieb für Unternehmen
+- **[Feeedback](https://feeedback.com)** — Personalisierte Google-Bewertungskarten mit QR-Code und Live-Vorschau
+- **[Venox Games](https://venoxgames.com)** — Indie-Studio für Mobile Games aus Deutschland
+- **[Mit Alles!](https://venoxgames.com/mit-alles)** — Berliner Döner-Simulator für iOS
+- **[Wordla](https://wordla.de)** — Tägliches fränkisches Worträtsel im Browser
+- **[Flappy RDSTR](https://flappy-roadster.com)** — Retro-Webspiel rund um den neuen Roadster
 
-## Open-Source AI Skills
+## Open-Source KI-Skills
 
-- **[Lern mich kennen](https://github.com/dominicvenox/lern-mich-kennen)** — Help your AI get to know you and build a personal profile
-- **[Venox Website](https://github.com/dominicvenox/venox-web)** — Design, build and refine websites with purposeful motion
-- **[Venox SEO/GEO](https://github.com/dominicvenox/venox-seogeo)** — Evidence-backed SEO and GEO audits with AI visibility tracking
+- **[Lern mich kennen](https://github.com/dominicvenox/lern-mich-kennen)** — Hilft deiner KI, dich und deine Arbeitsweise kennenzulernen
+- **[Venox Website](https://github.com/dominicvenox/venox-web)** — Websites gestalten, bauen und gezielt mit Bewegung verfeinern
+- **[Venox SEO/GEO](https://github.com/dominicvenox/venox-seogeo)** — Belegbare SEO- und GEO-Audits mit KI-Sichtbarkeits-Tracking
 
-## Connect
+## Kontakt & Kanäle
 
-- [dominicgerber.com](https://dominicgerber.com/)
-- [X (@dominicvenox)](https://x.com/dominicvenox)
-- [LinkedIn](https://www.linkedin.com/in/dominic-gerber-venox/)
+- [dominicgerber.de](https://dominicgerber.de/)
+- [venox.ai](https://venox.ai)
+- [LinkedIn (Dominic Gerber)](https://www.linkedin.com/in/dominic-gerber-venox/)
+- [LinkedIn (Venox)](https://www.linkedin.com/company/venox-ai/)
 - [YouTube](https://www.youtube.com/@dominicvenox)
+- [X (@dominicvenox)](https://x.com/dominicvenox)
 - [Instagram](https://www.instagram.com/dominicvenox/)
+- [Facebook](https://www.facebook.com/dominicvenox)
 - [TikTok](https://www.tiktok.com/@dominicvenox)
