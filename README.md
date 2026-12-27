@@ -35,4 +35,4 @@ Gründer von [Venox](https://venox.ai) — individuelle Software, Apps, Schnitts
 - [X (@dominicgerberde)](https://x.com/dominicgerberde)
 - [Instagram](https://www.instagram.com/dominicgerberde/)
 - [Facebook](https://www.facebook.com/dominicvenox)
-- [TikTok](https://www.tiktok.com/@dominicvenox)
+- [TikTok](https://www.tiktok.com/@dominicgerberde)
